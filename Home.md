@@ -30,9 +30,3 @@ Welcome to the **MPMC Emulator Wiki** — your central hub for everything relate
 The **MPMC Emulator** is a full-fledged web-based system emulation platform designed to simulate **8086 and 8051 microprocessors**, complete with assembler/disassembler, opcode visualizer, and keyboard controls — built in **TypeScript + Next.js + Tailwind CSS**.
 
 ---
-
-## 🪶 Footer
-
-© 2025 **MPMC Emulator Project**  
-Maintained by [Aj Rock](https://github.com/<your-username>)  
-[🏠 Back to Repository](../) • [🧱 Issues](../issues)
